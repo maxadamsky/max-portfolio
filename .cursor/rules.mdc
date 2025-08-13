@@ -1,0 +1,55 @@
+## Project rules (always applied)
+
+- **Mission**: Deliver a modern, sleek, intuitive portfolio web app that showcases advanced data concepts (ingestion, pipelines, APIs, Delta-style sharing, AI enablement, data quality, centralized observability, orchestration, interactive AI across generative/agentic/discriminative/RL) with zero-to-near-zero cost, high reliability, and immediate wow factor.
+- **Audience**: Recruiters and hiring managers first; should impress senior engineers and product leaders as well.
+- **Reliability**: Prefer mainstream-stable tech with modern features. Degrade gracefully; everything must work without secrets or paid services by default.
+- **Cost**: Default to $0. Paid APIs are opt-in via env vars.
+- **Navigation**: Intuitive first. Non-confusing labels, guided flows, and clear calls to action are mandatory.
+
+### Architecture & stack
+- **Framework**: Next.js (App Router) + TypeScript (strict), SSR-first with progressive enhancement.
+- **UI**: Tailwind CSS + shadcn/ui, MDX for content. Dark mode by default with system preference support.
+- **Content**: Ingest resume and LinkedIn export. Store parsed artifacts under `data/` (e.g., `data/raw/resume.txt`, `data/linkedin/**`).
+- **Data layer**: File-based demo datasets by default. Optional hosted Postgres (e.g., Neon free) if needed.
+- **APIs**: Route handlers and edge-safe utilities; no secrets required for core flows.
+- **Observability**: Include OpenTelemetry instrumentation and an in-app observability view that can run locally without external SaaS.
+- **Pipelines**: Simulate/visualize DAGs with real code paths and schedulable jobs, but use deterministic, local, cached data to avoid external flakiness.
+- **Delta-style sharing**: Demonstrate concepts with Parquet/Arrow assets and a documented sharing model; real external infra optional.
+
+### AI strategy
+- **Local-first**: Default to in-browser models (WebGPU/WebAssembly via WebLLM or Transformers.js) so it works with no API keys. Provide model size-aware lazy loading.
+- **Cloud optional**: If `OPENAI_API_KEY` is present, enable cloud inference as a faster fallback. App must remain fully functional without it.
+- **RAG**: Index `data/raw/resume.txt` and LinkedIn export for Q&A. Explainability: show sources and chunks.
+- **Ethos**: Highlight “vibe coding” as a deliberate product/UX practice with citations to authoritative sources like CACM’s discussion of vibe coding for PMs ([CACM article](https://cacm.acm.org/blogcacm/the-vibe-coding-imperative-for-product-managers/)).
+
+### Accessibility, performance, and SEO
+- **A11y**: Adhere to WCAG 2.1 AA; semantic HTML, keyboard nav, focus rings, and aria where necessary.
+- **Performance**: Lighthouse 90+ for Performance/Accessibility/Best Practices/SEO on key pages. Optimize LCP/CLS/INP.
+- **SEO**: Clear metadata, canonical tags, dynamic OG images. Index only intended content.
+
+### Testing & quality
+- **Tests**: Unit (Vitest), component (React Testing Library), and E2E (Playwright) across Chromium/WebKit/Firefox before shipping.
+- **Types & lint**: TypeScript strict, ESLint, and Prettier. No type-unsafe shortcuts.
+- **CI**: Run tests, typecheck, and lint in CI. Treat failures as blockers.
+- **User preference**: Thorough testing before declaring ready (persisted team norm).
+
+### Source, licensing, and hosting
+- **OSS**: Public repository under MIT unless otherwise specified.
+- **Hosting**: Prefer Vercel or Cloudflare free tiers. Must work locally with `pnpm dev` and on hosts with only standard env vars.
+
+### Content ingestion rules
+- **Resume**: Convert `/Users/maxadamsky/Downloads/Max Adamsky - Resume.docx` into `data/raw/resume.txt` for parsing and RAG.
+- **LinkedIn**: When the export is available, place under `data/linkedin/` and parse. Reference LinkedIn’s official “Download your account data” workflow for provenance and compliance ([LinkedIn help](https://www.linkedin.com/help/linkedin/answer/a1339364/downloading-your-account-data)).
+- **Privacy**: Avoid committing private PII beyond what’s already public on the resume or public LinkedIn.
+
+### Authoring rules for contributors and tools
+- **Indentation**: Always preserve existing indentation characters and width. Never mix tabs/spaces or reformat unrelated code.
+- **Scope of edits**: Keep edits minimal and localized. Do not reflow or mass-format files without reason.
+- **Docs-first**: Update `README`, `docs/architecture.md`, and `docs/data-pipelines.md` alongside feature work.
+- **Absolute paths in local commands**: Prefer absolute paths on macOS when referencing user files.
+
+### Success criteria
+- **Wow on first load**, sustained depth on exploration.
+- **Intuitive navigation and guided discovery** throughout.
+- **Works offline or with flaky networks** for core demos.
+- **No secrets required** for the main experience; paid services strictly optional.

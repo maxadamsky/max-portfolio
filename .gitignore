@@ -1,0 +1,7 @@
+data/raw/
+data/linkedin/
+*.DS_Store
+node_modules/
+.env*
+
+

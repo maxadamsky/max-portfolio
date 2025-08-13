@@ -1,0 +1,391 @@
+Strategic product leader with deep expertise in enterprise data platforms, ingestion architecture, and scalable analytics infrastructure. Adept at designing systems that power downstream use cases in artificial intelligence (AI), machine learning (ML), business intelligence (BI), and advanced analytics. Proven success guiding global teams and building platforms that support privacy-safe audience activation, performance measurement, and AI readiness. Known for improving data availability, enhancing observability, and reducing operational overhead through thoughtful architecture and agile execution.
+Strategic product leader with deep expertise in enterprise data platforms, ingestion architecture, and scalable analytics infrastructure. Adept at designing systems that power downstream use cases in artificial intelligence (AI), machine learning (ML), business intelligence (BI), and advanced analytics. Proven success guiding global teams and building platforms that support privacy-safe audience activation, performance measurement, and AI readiness. Known for improving data availability, enhancing observability, and reducing operational overhead through thoughtful architecture and agile execution.
+P R O F I L E   S U M M A R Y
+
+P R O F I L E   S U M M A R Y
+
+
+MA
+
+MA
+
+
+C O R E   C O M P E T E N C I E S
+
+C O R E   C O M P E T E N C I E S
+
+Designing and scaling high-throughput, low-latency data platforms
+	•	Managing ingestion and delivery pipelines across global environments
+	•	Enabling AI, ML, BI, and advanced analytics through platform modernization
+	•	Understanding of advertising use cases (audience, activation, measurement)
+	•	Building privacy-centric clean room and governance frameworks
+	•	Aligning infrastructure strategy with business and monetization goals
+	•	Driving observability, access control, and SLA-based operations
+	•	Designing and scaling high-throughput, low-latency data platforms
+	•	Managing ingestion and delivery pipelines across global environments
+	•	Enabling AI, ML, BI, and advanced analytics through platform modernization
+	•	Understanding of advertising use cases (audience, activation, measurement)
+	•	Building privacy-centric clean room and governance frameworks
+	•	Aligning infrastructure strategy with business and monetization goals
+	•	Driving observability, access control, and SLA-based operations
+
+MAX ADAMSKY
+  Director, Product – Enterprise Data & Platform Strategy
+
+MAX ADAMSKY
+  Director, Product – Enterprise Data & Platform Strategy
+
+
+
+CONTACT
+CONTACT
+(954) 249-0662
+
+
+
+maxwelladamsky@gmail.com
+ 
+
+
+linkedin.com/in/maxadamsky
+
+
+
+
+
+(954) 249-0662
+
+
+
+maxwelladamsky@gmail.com
+ 
+
+
+linkedin.com/in/maxadamsky
+
+
+
+P R O F E S S I O N A L   E X P E R I E N C E
+
+P R O F E S S I O N A L   E X P E R I E N C E
+
+Publicis Media
+  Director, Product – Enterprise Data & Platform Strategy			               May 2025 – Present
+	•	Shaped enterprise data strategy by aligning platform investments with cross-functional priorities and executive business objectives.
+	•	Delivered roadmaps for modern, AI/ML-ready data infrastructure that improved scalability and enabled cross-domain analytics.
+	•	Led ingestion and delivery pipeline design to support global enterprise integration and downstream data activation.
+	•	Collaborated with privacy and legal teams to ensure governance-compliant third-party data integration across internal and external systems.
+	•	Managed and mentored a 15-person international team, tailoring agile delivery models to improve team velocity and cross-functional coordination.
+  Key Accomplishments
+	•	Designed and proposed a scalable self-service data permissioning framework to streamline onboarding, reduce offshore support dependency, and extend usability across curated data sources, data models, analytics applications, and AI/ML workloads.
+	•	Developed strategic roadmap to replace 4+ legacy tools with a cloud-native observability platform; initiative in progress with expected gains in uptime and monitoring coverage.
+	•	Increased delivery throughput by 25% across global agile teams by coaching toward improved sprint execution and support ticket resolution processes.
+
+Senior Manager, Product – Data Lakehouse				             Jul. 2023 – May 2025
+	•	Oversaw ingestion of data from 50+ vendors, working with engineering to support API integrations, ingestion monitoring, and operational tooling.
+	•	Managed vendor integration strategy using Delta Sharing and API-based delivery pipelines, standardizing ingestion processes across business units.
+	•	Led two agile teams distributed across New York and Germany, aligning backlog execution to infrastructure priorities and business needs.
+	•	Collaborated with stakeholders to define platform roadmap and data strategy, with a focus on scalability, governance, and platform reliability.
+	•	Worked cross-functionally with legal and privacy teams to maintain compliance with GDPR/CCPA and enable governance-aligned data practices.
+	•	Partnered with engineering on observability tooling to support ingestion health monitoring and reduce manual intervention during incidents.
+  Key Accomplishments
+	•	Enabled global markets to leverage the U.S.-based data lake ingestion framework and platform capabilities, eliminating the need for duplicative data lakes and ingestion systems across regions.
+	•	Directed improvements to observability and operational tooling, reducing manual triage effort and accelerating issue detection across ingestion workflows.
+	•	Partnered with engineering and operations to streamline onboarding processes through improved access controls and automation, enabling faster adoption by international teams.
+Publicis Media
+  Director, Product – Enterprise Data & Platform Strategy			               May 2025 – Present
+	•	Shaped enterprise data strategy by aligning platform investments with cross-functional priorities and executive business objectives.
+	•	Delivered roadmaps for modern, AI/ML-ready data infrastructure that improved scalability and enabled cross-domain analytics.
+	•	Led ingestion and delivery pipeline design to support global enterprise integration and downstream data activation.
+	•	Collaborated with privacy and legal teams to ensure governance-compliant third-party data integration across internal and external systems.
+	•	Managed and mentored a 15-person international team, tailoring agile delivery models to improve team velocity and cross-functional coordination.
+  Key Accomplishments
+	•	Designed and proposed a scalable self-service data permissioning framework to streamline onboarding, reduce offshore support dependency, and extend usability across curated data sources, data models, analytics applications, and AI/ML workloads.
+	•	Developed strategic roadmap to replace 4+ legacy tools with a cloud-native observability platform; initiative in progress with expected gains in uptime and monitoring coverage.
+	•	Increased delivery throughput by 25% across global agile teams by coaching toward improved sprint execution and support ticket resolution processes.
+
+Senior Manager, Product – Data Lakehouse				             Jul. 2023 – May 2025
+	•	Oversaw ingestion of data from 50+ vendors, working with engineering to support API integrations, ingestion monitoring, and operational tooling.
+	•	Managed vendor integration strategy using Delta Sharing and API-based delivery pipelines, standardizing ingestion processes across business units.
+	•	Led two agile teams distributed across New York and Germany, aligning backlog execution to infrastructure priorities and business needs.
+	•	Collaborated with stakeholders to define platform roadmap and data strategy, with a focus on scalability, governance, and platform reliability.
+	•	Worked cross-functionally with legal and privacy teams to maintain compliance with GDPR/CCPA and enable governance-aligned data practices.
+	•	Partnered with engineering on observability tooling to support ingestion health monitoring and reduce manual intervention during incidents.
+  Key Accomplishments
+	•	Enabled global markets to leverage the U.S.-based data lake ingestion framework and platform capabilities, eliminating the need for duplicative data lakes and ingestion systems across regions.
+	•	Directed improvements to observability and operational tooling, reducing manual triage effort and accelerating issue detection across ingestion workflows.
+	•	Partnered with engineering and operations to streamline onboarding processes through improved access controls and automation, enabling faster adoption by international teams.
+
+SKILLS
+SKILLS
+Product & Strategy
+	•	Enterprise Data Platform Product Management
+	•	Platform Roadmap Development & Execution
+	•	Stakeholder Alignment & Executive Communication
+	•	Product Lifecycle Management (PLM)
+	•	Vendor & Partner Management (API, SaaS, Data Platforms)
+Data Architecture & Engineering
+	•	Scalable Data Ingestion Frameworks
+	•	Data Integration & Interoperability (API, Delta Sharing)
+	•	Data Modeling for Analytics Enablement
+	•	Cloud-Native Architecture (AWS, GCP, Azure)
+	•	Observability & Monitoring Systems
+Analytics & AI Enablement
+	•	AI/ML Data Readiness & Pipeline Enablement
+	•	BI Platform Integration & Enablement
+	•	Data Governance & Compliance
+	•	Self-Service Data Access Solutions
+	•	Metadata Management & Data Catalogs
+Leadership & Delivery
+	•	Global Agile Team Leadership (Scrum, Kanban)
+	•	Cross-Functional Collaboration (Engineering, Legal, Privacy)
+	•	Change Management & Process Optimization
+	•	Mentorship & Talent Development
+Product & Strategy
+	•	Enterprise Data Platform Product Management
+	•	Platform Roadmap Development & Execution
+	•	Stakeholder Alignment & Executive Communication
+	•	Product Lifecycle Management (PLM)
+	•	Vendor & Partner Management (API, SaaS, Data Platforms)
+Data Architecture & Engineering
+	•	Scalable Data Ingestion Frameworks
+	•	Data Integration & Interoperability (API, Delta Sharing)
+	•	Data Modeling for Analytics Enablement
+	•	Cloud-Native Architecture (AWS, GCP, Azure)
+	•	Observability & Monitoring Systems
+Analytics & AI Enablement
+	•	AI/ML Data Readiness & Pipeline Enablement
+	•	BI Platform Integration & Enablement
+	•	Data Governance & Compliance
+	•	Self-Service Data Access Solutions
+	•	Metadata Management & Data Catalogs
+Leadership & Delivery
+	•	Global Agile Team Leadership (Scrum, Kanban)
+	•	Cross-Functional Collaboration (Engineering, Legal, Privacy)
+	•	Change Management & Process Optimization
+	•	Mentorship & Talent Development
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Publicis Media Experience Continued…
+
+Technical Product Manager – Data Lake				         	            Dec. 2021 – Jul. 2023
+	•	Supported 150+ clients and 10 agency teams by ensuring reliable data delivery and ingestion workflows.
+	•	Led agile delivery across engineering, analytics, and QA teams, aligning work to platform improvement priorities.
+	•	Designed Tableau dashboards to visualize ingestion health and platform stability across pipelines.
+	•	Implemented automated monitoring and alerting to shorten incident resolution times.
+	•	Onboarded and trained new team members in platform architecture, governance standards, and agile processes.
+  Key Accomplishments
+	•	Helped evolve data lake architecture to improve ingestion stability, performance, and scalability for analytics and AI workloads.
+	•	Collaborated with engineering to expand ingestion monitoring and observability, reducing data delivery incidents and enabling faster troubleshooting.
+	•	Partnered with operations to improve platform uptime through targeted refactoring and proactive issue detection.
+
+Payrix
+Product Manager – Data, BI & Reporting			  	    	          Mar. 2021 – Dec. 2021
+	•	Designed organization-wide data strategy with emphasis on quality, governance, and consistent KPI definitions.
+	•	Improved reporting systems to eliminate redundancy and enhance executive reporting accuracy.
+	•	Defined BI roadmap with focus on self-service analytics and visualization capabilities.
+	•	Collected and integrated cross-functional feedback to enhance dashboard usability and adoption.
+	•	Evaluated and recommended BI tools to meet evolving business and analytics requirements.
+  Key Accomplishments
+	•	Implemented reporting workflow improvements that saved 15+ hours weekly per manager through automation and simplification.
+	•	Consolidated BI tools, reducing reporting infrastructure costs by $20,000 annually while improving alignment with future analytics needs.
+
+Carter’s, Inc.
+Senior Inventory Analyst						          Feb. 2019 – Mar. 2021
+	•	Integrated sales forecasting models into planning tools to increase allocation accuracy across store locations.
+	•	Developed store localization strategies based on regional sales velocity and inventory needs.
+	•	Built Tableau dashboards to improve visibility into inventory levels and regional sales performance.
+	•	Automated manual forecasting and reporting tasks to reduce errors and improve turnaround time.
+	•	Mentored junior analysts in Excel, Tableau, SQL, and forecast modeling techniques.
+  Key Accomplishments
+	•	Delivered a sales forecasting tool under budget by $80,000 while meeting all project deadlines.
+	•	Improved store-level product allocation, generating $1.5M+ in incremental profit through data-driven localization strategies.
+
+Daugherty Business Solutions (Contracted to Cox Automotive)
+Associate Consultant						           Apr. 2018 – Feb. 2019
+	•	Developed and maintained data pipelines to ensure accurate transfer of transactional data into compensation systems.
+	•	Led client sessions to gather and refine data requirements, improving downstream processing accuracy.
+	•	Delivered Tableau training sessions for new consultants and certification candidates.
+  Key Accomplishments
+	•	Automated compensation system validation workflows, saving the equivalent of 3 full-time employee hours per cycle.
+	•	Prevented multi-million-dollar payment errors by enabling early detection of cross-system data mismatches.
+	•	Cleaned and maintained large datasets for HR and compensation analysis, ensuring data integrity and usability.
+
+HD Supply, Inc.
+Business Intelligence Developer | Associate Developer | BI Intern		          May 2015 – Apr. 2018
+	•	Designed and maintained BI solutions, ETL processes, and reporting dashboards to improve decision-making and KPI tracking.
+	•	Supported cross-functional teams with SQL development, data integration, and user training.
+Publicis Media Experience Continued…
+
+Technical Product Manager – Data Lake				         	            Dec. 2021 – Jul. 2023
+	•	Supported 150+ clients and 10 agency teams by ensuring reliable data delivery and ingestion workflows.
+	•	Led agile delivery across engineering, analytics, and QA teams, aligning work to platform improvement priorities.
+	•	Designed Tableau dashboards to visualize ingestion health and platform stability across pipelines.
+	•	Implemented automated monitoring and alerting to shorten incident resolution times.
+	•	Onboarded and trained new team members in platform architecture, governance standards, and agile processes.
+  Key Accomplishments
+	•	Helped evolve data lake architecture to improve ingestion stability, performance, and scalability for analytics and AI workloads.
+	•	Collaborated with engineering to expand ingestion monitoring and observability, reducing data delivery incidents and enabling faster troubleshooting.
+	•	Partnered with operations to improve platform uptime through targeted refactoring and proactive issue detection.
+
+Payrix
+Product Manager – Data, BI & Reporting			  	    	          Mar. 2021 – Dec. 2021
+	•	Designed organization-wide data strategy with emphasis on quality, governance, and consistent KPI definitions.
+	•	Improved reporting systems to eliminate redundancy and enhance executive reporting accuracy.
+	•	Defined BI roadmap with focus on self-service analytics and visualization capabilities.
+	•	Collected and integrated cross-functional feedback to enhance dashboard usability and adoption.
+	•	Evaluated and recommended BI tools to meet evolving business and analytics requirements.
+  Key Accomplishments
+	•	Implemented reporting workflow improvements that saved 15+ hours weekly per manager through automation and simplification.
+	•	Consolidated BI tools, reducing reporting infrastructure costs by $20,000 annually while improving alignment with future analytics needs.
+
+Carter’s, Inc.
+Senior Inventory Analyst						          Feb. 2019 – Mar. 2021
+	•	Integrated sales forecasting models into planning tools to increase allocation accuracy across store locations.
+	•	Developed store localization strategies based on regional sales velocity and inventory needs.
+	•	Built Tableau dashboards to improve visibility into inventory levels and regional sales performance.
+	•	Automated manual forecasting and reporting tasks to reduce errors and improve turnaround time.
+	•	Mentored junior analysts in Excel, Tableau, SQL, and forecast modeling techniques.
+  Key Accomplishments
+	•	Delivered a sales forecasting tool under budget by $80,000 while meeting all project deadlines.
+	•	Improved store-level product allocation, generating $1.5M+ in incremental profit through data-driven localization strategies.
+
+Daugherty Business Solutions (Contracted to Cox Automotive)
+Associate Consultant						           Apr. 2018 – Feb. 2019
+	•	Developed and maintained data pipelines to ensure accurate transfer of transactional data into compensation systems.
+	•	Led client sessions to gather and refine data requirements, improving downstream processing accuracy.
+	•	Delivered Tableau training sessions for new consultants and certification candidates.
+  Key Accomplishments
+	•	Automated compensation system validation workflows, saving the equivalent of 3 full-time employee hours per cycle.
+	•	Prevented multi-million-dollar payment errors by enabling early detection of cross-system data mismatches.
+	•	Cleaned and maintained large datasets for HR and compensation analysis, ensuring data integrity and usability.
+
+HD Supply, Inc.
+Business Intelligence Developer | Associate Developer | BI Intern		          May 2015 – Apr. 2018
+	•	Designed and maintained BI solutions, ETL processes, and reporting dashboards to improve decision-making and KPI tracking.
+	•	Supported cross-functional teams with SQL development, data integration, and user training.
+CERTIFICATIONS
+
+
+CERTIFICATIONS
+
+
+EDUCATION
+
+
+
+EDUCATION
+
+
+
+Syracuse University – Syracuse, NY Master of Science in Business Analytics
+Dec. 2018
+
+University of Central Florida – Orlando, FL Bachelor of Science in Information Technology		
+May 2016
+	•	President’s Honor Roll
+
+
+
+Databricks Fundamentals, AWS Data Lab Participant
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Syracuse University – Syracuse, NY Master of Science in Business Analytics
+Dec. 2018
+
+University of Central Florida – Orlando, FL Bachelor of Science in Information Technology		
+May 2016
+	•	President’s Honor Roll
+
+
+
+Databricks Fundamentals, AWS Data Lab Participant
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
