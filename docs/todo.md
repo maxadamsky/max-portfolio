@@ -1,0 +1,24 @@
+# TODO / Roadmap
+
+- **Phase 1: AI Chat (RAG)**
+  - Index `data/raw/resume.txt` and LinkedIn export under `data/linkedin/`
+  - Local-first model (WebGPU/WebAssembly via WebLLM/Transformers.js), OpenAI optional via `OPENAI_API_KEY`
+  - Show sources and chunk highlights for answers
+- **Phase 2: Pipelines**
+  - React Flow DAG simulator with ingestion → transform → publish stages
+  - Deterministic local data; schedulable demo jobs; progress and run history
+- **Phase 3: Data Quality**
+  - Lightweight profiles and expectations on sample datasets (completeness, freshness, schema drift)
+  - Visual summaries and drilldowns
+- **Phase 4: Observability**
+  - OpenTelemetry instrumentation; in-app traces/metrics view; no external SaaS
+- **Phase 5: Delta Sharing (Concept)**
+  - Parquet/Arrow local samples and documented sharing contract; optional external endpoints later
+- **Future: Analytics**
+  - Keep Vercel Analytics by default; evaluate Plausible/Umami/PostHog (privacy-first) as optional add-ons
+- **Branding & UX**
+  - Inspired by Scale and Cohere, but original design and motion; minimal unused whitespace; intuitive navigation
+  - Prominent "Vibe Coded" note with CACM citation
+- **Platform**
+  - PWA/offline for core demo pages
+  - E2E coverage with Playwright (Chromium/WebKit/Firefox) and CI checks
