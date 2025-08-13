@@ -6,8 +6,8 @@ export default function Home() {
           Composable data, AI, and observability — showcased.
         </h1>
         <p className="text-base text-black/70 dark:text-white/70 mb-6">
-          Pipeline Atlas demonstrates ingestion, pipelines, data quality, observability, and AI enablement using
-          modern, reliable, mostly zero-cost tech. Built by Max Adamsky for recruiters, hiring managers, and
+          The Data Playbook Portfolio demonstrates ingestion, pipelines, data quality, observability, and AI enablement
+          using modern, reliable, mostly zero-cost tech. Built by Max Adamsky for recruiters, hiring managers, and
           engineers who care about clarity, reliability, and impact.
         </p>
         <div className="flex gap-4">

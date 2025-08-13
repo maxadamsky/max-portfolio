@@ -1,4 +1,4 @@
-# Pipeline Atlas (Max Adamsky)
+# Max Adamsky — Data Playbook Portfolio
 
 A modern, reliable portfolio showcasing composable data systems, AI enablement, data quality, observability, and "Delta sharing" concepts with a zero/low-cost default stack. Built with Next.js App Router + TypeScript, Tailwind, and local-first AI; cloud inference optional.
 

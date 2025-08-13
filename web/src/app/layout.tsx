@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Pipeline Atlas — Max Adamsky",
+  title: "Max Adamsky — Data Playbook Portfolio",
   description: "Composable data systems, AI enablement, and observability — portfolio by Max Adamsky.",
 };
 
@@ -32,7 +32,7 @@ export default function RootLayout({
         <header className="w-full border-b border-black/10 dark:border-white/10">
           <nav className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">
             <Link href="/" className="text-base font-semibold tracking-tight">
-              Pipeline Atlas
+              Data Playbook Portfolio
             </Link>
             <div className="flex items-center gap-5 text-sm">
               <Link href="/pipelines" className="hover:underline">Pipelines</Link>
